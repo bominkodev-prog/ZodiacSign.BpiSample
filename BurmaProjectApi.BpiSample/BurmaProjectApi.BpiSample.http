@@ -1,0 +1,6 @@
+@BurmaProjectApi.BpiSample_HostAddress = http://localhost:5078
+
+GET {{BurmaProjectApi.BpiSample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
